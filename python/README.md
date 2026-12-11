@@ -1,7 +1,7 @@
 ## 1. Environment
 
 - Python 3.14.11
-- pip 26.3
+- pip 26.3.1
 
 ## 2. Install Libraries via requirements.txt
 
