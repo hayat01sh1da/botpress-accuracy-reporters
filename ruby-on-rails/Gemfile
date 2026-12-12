@@ -55,7 +55,7 @@ group :development do
   # Typechecking
   gem 'rbs-inline', '~> 0.14.0', require: false
   gem 'rbs_rails', '~> 0.13.1', require: false
-  gem 'steep', '~> 2.1.0', require: false
+  gem 'steep', '~> 2.2.0', require: false
 end
 
 group :test do
