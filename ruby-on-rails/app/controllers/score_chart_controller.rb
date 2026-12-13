@@ -42,7 +42,7 @@ class ScoreChartController < ApplicationController
   end
 
   def filename
-    "accuracy_score_chart_#{DateTime.current.strftime('%F%T').gsub(/[:-]/, '')}.csv"
+    "accuracy_score_chart_#{Time.current.strftime('%F%T').gsub(/[:-]/, '')}.csv"
   end
 
   def redirect_to_new_score_chart_url

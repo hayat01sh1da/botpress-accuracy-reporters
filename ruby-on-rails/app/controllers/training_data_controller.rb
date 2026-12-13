@@ -27,6 +27,6 @@ class TrainingDataController < ApplicationController
   end
 
   def filename
-    "training_data_#{DateTime.current.strftime('%F%T').gsub(/[:-]/, '')}.json"
+    "training_data_#{Time.current.strftime('%F%T').gsub(/[:-]/, '')}.json"
   end
 end
