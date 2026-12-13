@@ -39,7 +39,7 @@ RSpec.describe TrainingDataController do
 
     context 'when a JSON training data file is selected' do
       let(:params)           { { training_data: nil } }
-      let(:postfix)          { DateTime.current.strftime('%F%T').gsub(/[:-]/, '') }
+      let(:postfix)          { Time.current.strftime('%F%T').gsub(/[:-]/, '') }
       let(:file_to_download) { "training_data_#{postfix}.json" }
 
       it 'returns a successful status code', skip: 'Pending until upload fixture wiring is in place' do

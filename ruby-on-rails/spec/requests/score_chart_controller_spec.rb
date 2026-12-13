@@ -147,7 +147,7 @@ RSpec.describe ScoreChartController do
     let(:source)           { Rails.root.join('csv/accuracy_score_chart_20211130220255.csv') }
     let(:dirname)          { Rails.root.join('tmp/downloads') }
     let(:destination)      { Rails.root.join(dirname, 'accuracy_score_chart_20211130220255.csv') }
-    let(:postfix)          { DateTime.current.strftime('%F%T').gsub(/[:-]/, '') }
+    let(:postfix)          { Time.current.strftime('%F%T').gsub(/[:-]/, '') }
     let(:file_to_download) { "accuracy_score_chart_#{postfix}.csv" }
 
     before do
