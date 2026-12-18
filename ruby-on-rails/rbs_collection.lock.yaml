@@ -6,7 +6,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: actionmailbox
@@ -14,7 +14,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: actionmailer
@@ -22,7 +22,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: actionpack
@@ -30,7 +30,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: actiontext
@@ -38,7 +38,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: actionview
@@ -46,7 +46,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: activejob
@@ -54,7 +54,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: activemodel
@@ -62,7 +62,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: activerecord
@@ -70,7 +70,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: activestorage
@@ -78,7 +78,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: activesupport
@@ -86,7 +86,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: base64
@@ -102,7 +102,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: cgi
@@ -110,7 +110,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: concurrent-ruby
@@ -118,7 +118,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: connection_pool
@@ -126,7 +126,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: crass
@@ -134,7 +134,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: csv
@@ -142,7 +142,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: date
@@ -162,7 +162,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: digest
@@ -174,7 +174,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: dotenv-rails
@@ -182,7 +182,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: drb
@@ -190,7 +190,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: erb
@@ -202,7 +202,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: fileutils
@@ -218,7 +218,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: i18n
@@ -226,7 +226,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: io-console
@@ -238,15 +238,19 @@ gems:
   source:
     type: stdlib
 - name: json
-  version: '0'
+  version: '3.0'
   source:
-    type: stdlib
+    type: git
+    name: ruby/gem_rbs_collection
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
+    remote: https://github.com/ruby/gem_rbs_collection.git
+    repo_dir: gems
 - name: logger
   version: '1.7'
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: loofah
@@ -254,7 +258,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: mail
@@ -262,7 +266,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: marcel
@@ -270,7 +274,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: mini_mime
@@ -278,7 +282,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: minitest
@@ -286,7 +290,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: monitor
@@ -298,7 +302,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: net-protocol
@@ -310,7 +314,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: nio4r
@@ -318,7 +322,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: nokogiri
@@ -326,7 +330,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: openssl
@@ -338,7 +342,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: pathname
@@ -362,7 +366,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: racc
@@ -370,7 +374,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: rack
@@ -378,7 +382,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: rack-mini-profiler
@@ -386,7 +390,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: rack-session
@@ -394,7 +398,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: rack-test
@@ -402,7 +406,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: rails-dom-testing
@@ -410,7 +414,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: rails-html-sanitizer
@@ -418,7 +422,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: railties
@@ -426,7 +430,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: rake
@@ -434,7 +438,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: random-formatter
@@ -450,7 +454,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: ripper
@@ -474,7 +478,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: sprockets-rails
@@ -482,7 +486,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: stringio
@@ -502,7 +506,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: time
@@ -526,7 +530,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: uri
@@ -538,7 +542,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: websocket-driver
@@ -546,7 +550,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: websocket-extensions
@@ -554,7 +558,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: zeitwerk
@@ -562,7 +566,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 87a6df7f2372320096166b9c7cc75029a00c68db
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 gemfile_lock_path: Gemfile.lock
