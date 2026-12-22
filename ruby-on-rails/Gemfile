@@ -14,13 +14,13 @@ gem 'sprockets-rails', '~> 3.5.2'
 
 gem 'dotenv-rails', '~> 3.2.0'
 
-gem 'rexml', '~> 3.4.9'
+gem 'rexml', '~> 3.5.1'
 
 # Reduces boot times through caching; required in config/boot.rb
 gem 'bootsnap', '~> 1.27.0', require: false
 
 # CSV
-gem 'csv', '~> 3.3.7'
+gem 'csv', '~> 3.3.8'
 
 # Data structure, similar to a Hash, that allows the definition of arbitrary attributes with their accompanying values
 gem 'ostruct', '~> 0.6.3'
@@ -51,7 +51,7 @@ group :development do
   gem 'rubocop-performance', '~> 1.27.0', require: false
   gem 'rubocop-rails', '~> 2.38.0', require: false
   gem 'rubocop-rspec', '~> 3.11.0', require: false
-  gem 'rubocop-rspec_rails', '~> 2.33.0', require: false
+  gem 'rubocop-rspec_rails', '~> 2.34.0', require: false
   # Typechecking
   gem 'rbs-inline', '~> 0.14.0', require: false
   gem 'rbs_rails', '~> 0.13.1', require: false
