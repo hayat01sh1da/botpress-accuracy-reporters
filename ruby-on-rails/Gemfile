@@ -20,7 +20,7 @@ gem 'rexml', '~> 3.5.2'
 gem 'bootsnap', '~> 1.27.1', require: false
 
 # CSV
-gem 'csv', '~> 3.3.8'
+gem 'csv', '~> 3.4.0'
 
 # Data structure, similar to a Hash, that allows the definition of arbitrary attributes with their accompanying values
 gem 'ostruct', '~> 0.6.3'
@@ -59,7 +59,7 @@ group :development do
 end
 
 group :test do
-  gem 'rspec-rails', '~> 8.1.1'
+  gem 'rspec-rails', '~> 8.1.2'
 end
 
 # Windows does not include zoneinfo files, so bundle the tzinfo-data gem
