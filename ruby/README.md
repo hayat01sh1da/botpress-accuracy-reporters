@@ -1,7 +1,7 @@
 ## 1. Environment
 
 - Ruby 4.1.0
-- Gemfile 4.1.0.beta1
+- Gemfile 4.1.4
 - Bundler 4.1.4
 
 ## 2. Install Gems via Gemfile and Bundler
