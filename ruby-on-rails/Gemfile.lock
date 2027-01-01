@@ -79,7 +79,7 @@ GEM
     base64 (0.3.0)
     bigdecimal (4.1.4)
     bindex (0.8.1)
-    bootsnap (1.27.1)
+    bootsnap (1.27.2)
       msgpack (~> 1.5)
     brakeman (8.1.1)
       racc
@@ -231,7 +231,7 @@ GEM
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
       tsort
-    regexp_parser (2.14.1)
+    regexp_parser (2.14.2)
     reline (0.8.0)
       io-console (~> 0.9)
     rexml (3.5.3)
@@ -278,7 +278,7 @@ GEM
       rack (>= 1.1)
       rubocop (>= 1.89.0, < 2.0)
       rubocop-ast (>= 1.44.0, < 2.0)
-    rubocop-rspec (3.11.0)
+    rubocop-rspec (3.12.0)
       lint_roller (~> 1.1)
       rubocop (~> 1.92)
     rubocop-rspec_rails (2.34.0)
@@ -339,7 +339,7 @@ PLATFORMS
   x86_64-linux
 
 DEPENDENCIES
-  bootsnap (~> 1.27.1)
+  bootsnap (~> 1.27.2)
   brakeman (~> 8.1.1)
   cgi (~> 0.5.2)
   csv (~> 3.4.0)
@@ -356,7 +356,7 @@ DEPENDENCIES
   rubocop (~> 1.93.0)
   rubocop-performance (~> 1.27.0)
   rubocop-rails (~> 2.38.0)
-  rubocop-rspec (~> 3.11.0)
+  rubocop-rspec (~> 3.12.0)
   rubocop-rspec_rails (~> 2.34.0)
   sprockets-rails (~> 3.5.2)
   steep (~> 2.2.1)
@@ -380,7 +380,7 @@ CHECKSUMS
   base64 (0.3.0) sha256=27337aeabad6ffae05c265c450490628ef3ebd4b67be58257393227588f5a97b
   bigdecimal (4.1.4) sha256=786b23cdc1f7d300c68400d618781cf8c812a5eceb657e7792774569a8cae593
   bindex (0.8.1) sha256=7b1ecc9dc539ed8bccfc8cb4d2732046227b09d6f37582ff12e50a5047ceb17e
-  bootsnap (1.27.1) sha256=edb8a9b07cec3f0ae9471035a2ec9309abddaa2cbe68d65bf6f2a9701bce4676
+  bootsnap (1.27.2) sha256=2a810eba5829b6ed30deb0719df69c0cad17f2a46692c95a7c24bd0ca7a629ca
   brakeman (8.1.1) sha256=a038d25ef911be910171222d2355e11ff5b5048cc4e2f08e7a4c11eccd4f418a
   builder (3.3.0) sha256=497918d2f9dca528fdca4b88d84e4ef4387256d984b8154e9d5d3fe5a9c8835f
   bundler (4.1.4) sha256=06422046a19bb67b046795d744a662f01d03a7c5e8ef44afbc3431f31c8dee2f
@@ -452,7 +452,7 @@ CHECKSUMS
   rbs-inline (0.14.0) sha256=eaf47b46690d63acddab1f6804c9cc205a4bc78e637cfc421a0b1239874ef51c
   rbs_rails (0.13.1) sha256=fc83e1f194a4e7fe46e8655e2771c3a00dd829124ae71f9b696cc151b085507e
   rdoc (8.2.0) sha256=c5dd59a5bec8d5eb2fda9e1de9fa9613576039ee42eaf73d209e2fb6cc67d70c
-  regexp_parser (2.14.1) sha256=5e75cc27cef496d3fb4a9e7439a7c7e49e0d9cf4e0eaa139e2a47d428b4fcdbb
+  regexp_parser (2.14.2) sha256=a4b88f2b4b13ecdda4d5a508abcb509cf7ae1bb0a9a09c38e6aef2bb160e140b
   reline (0.8.0) sha256=20788797551cb692dfb7a6b7e2b7e4de8560f31ba96c13582b359c5851f59837
   rexml (3.5.3) sha256=ba00c7031849b0b8a9f5d950da713c806fef2aee7e74e8f44f1320d9b261d510
   rspec-core (3.13.8) sha256=668c4355ef6a5c85401f3225a5248b3eadc652453c783f3dbd0b0b265e5dd2de
@@ -464,7 +464,7 @@ CHECKSUMS
   rubocop-ast (1.54.0) sha256=11f7cadec54e593e905b1bb78f2b28bdd4b8e13b34cb82fe49c876e3dd5008c1
   rubocop-performance (1.27.0) sha256=eeeb1374d062a368ee1c787b70eb0b0cc4b184cb1f8565f424760946146d61ce
   rubocop-rails (2.38.0) sha256=6e2b7c532efa95e3050371bec20b8f5b025662acead8bc70ee31f0e3e6fa2f06
-  rubocop-rspec (3.11.0) sha256=3be37ecf0330634f4e53e0491ed71424daf004e33120bb6c7c5e17d67267c091
+  rubocop-rspec (3.12.0) sha256=9bf1287a3e731cb1d56737d1c85cc12684491a92d1893ab5ec493651d0d153ab
   rubocop-rspec_rails (2.34.0) sha256=eb2ae1ff2ff35c62bd3e8a455f1ac213bbdbe8db7e80a2f5b069504940479f9d
   ruby-progressbar (1.13.0) sha256=80fc9c47a9b640d6834e0dc7b3c94c9df37f08cb072b7761e4a71e22cff29b33
   securerandom (0.4.1) sha256=cc5193d414a4341b6e225f0cb4446aceca8e50d5e1888743fac16987638ea0b1
